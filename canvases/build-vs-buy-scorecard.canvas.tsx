@@ -265,6 +265,7 @@ export default function BuildVsBuyScorecard() {
         <Text tone="secondary">
           Interactive instrument for the checklist in scorecards/build-vs-buy-scorecard.md.
           Set context, lean each dimension, then send the verdict back to chat.
+          Framing inspired by Rob Shocks (Switch Dimension / Build With AI).
         </Text>
       </Stack>
 

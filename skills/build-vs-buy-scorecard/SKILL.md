@@ -10,6 +10,8 @@ description: >-
 
 Interactive instrument for the checklist at `scorecards/build-vs-buy-scorecard.md`.
 
+**Idea credit:** [Rob Shocks](https://www.youtube.com/@RobShocks) — [Switch Dimension / Build With AI](https://hub.switchdimension.com/live/weekly-meetup-build-with-ai).
+
 ## When to use
 
 - User asks to run / open the build-vs-buy scorecard

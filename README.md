@@ -4,6 +4,8 @@ An interactive [Cursor Canvas](https://cursor.com/blog/canvas) + agent skill for
 
 Lean each of eight criteria (Buy / Neutral / Build), get a live verdict, then dump the filled scorecard back into chat.
 
+**Idea credit:** [Rob Shocks](https://www.youtube.com/@RobShocks) ([Switch Dimension](https://www.switchdimension.com/) / [Build With AI](https://hub.switchdimension.com/live/weekly-meetup-build-with-ai) community). This interactive Canvas packages the build-vs-buy framing Rob shared with the community; implementation is separate.
+
 ![Build vs. Buy Scorecard Canvas](docs/screenshot.png)
 
 ## What’s included

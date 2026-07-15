@@ -1,5 +1,7 @@
 ## Build vs. Buy Scorecard
 
+> Framing inspired by **Rob Shocks** ([YouTube](https://www.youtube.com/@RobShocks)) of the [Switch Dimension — Build With AI](https://hub.switchdimension.com/live/weekly-meetup-build-with-ai) community.
+
 - **Start with the job**
   - What problem are we solving?
   - Is it just for me, or for a team?
