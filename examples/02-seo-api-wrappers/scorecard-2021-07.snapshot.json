@@ -1,0 +1,46 @@
+{
+  "scenarioTitle": "SEO API-wrapper UIs",
+  "asOf": "2021-07",
+  "problem": "Keyword, SERP, and backlink research formatted for my content workflow",
+  "audience": "Just me",
+  "workflowKind": "Core workflow",
+  "verdict": "Buy",
+  "score": -7,
+  "buyCount": 8,
+  "neutralCount": 0,
+  "buildCount": 0,
+  "criteria": [
+    {
+      "title": "Start with the job",
+      "lean": "buy"
+    },
+    {
+      "title": "Compare the real monthly cost",
+      "lean": "buy"
+    },
+    {
+      "title": "Check the product gap",
+      "lean": "buy"
+    },
+    {
+      "title": "Look at time to value",
+      "lean": "buy"
+    },
+    {
+      "title": "Factor in scale",
+      "lean": "buy"
+    },
+    {
+      "title": "Assess control vs. convenience",
+      "lean": "buy"
+    },
+    {
+      "title": "Check roadmap risk",
+      "lean": "buy"
+    },
+    {
+      "title": "Use a simple decision test",
+      "lean": "buy"
+    }
+  ]
+}

@@ -14,6 +14,8 @@ Illustrative worked example — not a financial audit.
 | **score** | −4 |
 | **verdict** | Buy |
 
+![Scorecard as of 2026-07](media/scorecard-2026-07.png)
+
 ## Criteria
 
 ### 1. Start with the job

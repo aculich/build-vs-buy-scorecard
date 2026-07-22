@@ -22,6 +22,14 @@ AI coding tools (Lovable, Windsurf, Cursor, etc.) to ship static or lightly dyna
 
 In 2021, time-to-value and maintenance made building a non-starter. By 2026, AI-assisted build compresses TTV to hours/days and flips monthly cost and control — same job, different economics.
 
+## Canvas snapshots
+
+Illustrative Canvas-style fills (not live IDE captures):
+
+| July 2021 — **Buy** | July 2026 — **Build** |
+|---------------------|------------------------|
+| ![Landing pages 2021 Buy](media/scorecard-2021-07.png) | ![Landing pages 2026 Build](media/scorecard-2026-07.png) |
+
 ## Files
 
 - [scorecard-2021-07.md](scorecard-2021-07.md) — verdict **Buy**

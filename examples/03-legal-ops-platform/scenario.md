@@ -22,6 +22,14 @@ Internal eng + AI coding / “vibe coded” internal tools — looks cheaper on 
 
 Shows the **stay Buy** path: AI improves build TTV, but support burden, maintenance, SLAs, and non-core domain still dominate. Same scorecard, different outcome than scenarios 01–02.
 
+## Canvas snapshots
+
+Illustrative Canvas-style fills (not live IDE captures):
+
+| July 2021 — **Buy** | July 2026 — **Buy** |
+|---------------------|---------------------|
+| ![Legal ops 2021 Buy](media/scorecard-2021-07.png) | ![Legal ops 2026 Buy](media/scorecard-2026-07.png) |
+
 ## Files
 
 - [scorecard-2021-07.md](scorecard-2021-07.md) — verdict **Buy**

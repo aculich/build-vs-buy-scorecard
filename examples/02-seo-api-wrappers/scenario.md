@@ -22,6 +22,14 @@ Thin custom apps on data APIs (e.g. DataForSEO) plus AI coding — “if the too
 
 2021: buying the suite was the only rational path. 2026: for *your* slice of the job, build wins on cost, TTV, and control — while full-crawl moats may still justify Buy if you need the vendor’s index wholesale.
 
+## Canvas snapshots
+
+Illustrative Canvas-style fills (not live IDE captures):
+
+| July 2021 — **Buy** | July 2026 — **Build** |
+|---------------------|------------------------|
+| ![SEO wrappers 2021 Buy](media/scorecard-2021-07.png) | ![SEO wrappers 2026 Build](media/scorecard-2026-07.png) |
+
 ## Files
 
 - [scorecard-2021-07.md](scorecard-2021-07.md) — verdict **Buy**

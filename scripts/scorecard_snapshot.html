@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Build vs. Buy Scorecard Snapshot</title>
+  <style>
+    :root {
+      --bg: #f7f7f8;
+      --surface: #ffffff;
+      --text: #1a1a1a;
+      --muted: #5c5c5c;
+      --border: #e2e2e4;
+      --buy: #1a7f4b;
+      --build: #2563eb;
+      --mixed: #b45309;
+      --neutral: #6b7280;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    #card {
+      width: 880px;
+      margin: 0;
+      padding: 28px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: #f0f0f1;
+    }
+    .pill.Buy { color: var(--buy); border-color: #b7e0c8; background: #eef8f2; }
+    .pill.Build { color: var(--build); border-color: #bfdbfe; background: #eff6ff; }
+    .pill.Mixed { color: var(--mixed); border-color: #fcd9a8; background: #fff7ed; }
+    .sub {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0 0 20px;
+      line-height: 1.45;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .stat {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      background: var(--bg);
+    }
+    .stat .v {
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+    .stat .v.Buy { color: var(--buy); }
+    .stat .v.Build { color: var(--build); }
+    .stat .v.Mixed { color: var(--mixed); }
+    .stat .v.ok { color: var(--buy); }
+    .stat .v.info { color: var(--build); }
+    .stat .l {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .bar-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .bar {
+      display: flex;
+      height: 10px;
+      border-radius: 6px;
+      overflow: hidden;
+      background: #e5e7eb;
+      margin-bottom: 20px;
+    }
+    .bar > span { display: block; height: 100%; }
+    .bar .buy { background: #34d399; }
+    .bar .neutral { background: #9ca3af; }
+    .bar .build { background: #60a5fa; }
+    .callout {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-bottom: 16px;
+      background: var(--bg);
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .callout strong { color: var(--text); display: block; margin-bottom: 4px; }
+    .box {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+    }
+    .box h2 {
+      margin: 0 0 10px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .ctx-row {
+      font-size: 13px;
+      margin-bottom: 6px;
+      color: var(--muted);
+    }
+    .ctx-row b { color: var(--text); font-weight: 600; }
+    .criteria { margin: 0; padding: 0; list-style: none; }
+    .criteria li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 0;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+    }
+    .criteria li:first-child { border-top: none; }
+    .lean {
+      flex-shrink: 0;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--neutral);
+    }
+    .lean.buy { color: var(--buy); }
+    .lean.build { color: var(--build); }
+    .footer {
+      margin-top: 8px;
+      font-size: 11px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div id="card">
+    <div class="header">
+      <h1>Build vs. Buy Scorecard</h1>
+      <span class="pill" id="verdict-pill">Mixed</span>
+    </div>
+    <p class="sub" id="subtitle">Illustrative Canvas-style snapshot of a worked example fill.</p>
+
+    <div class="stats">
+      <div class="stat"><div class="v" id="stat-verdict">Mixed</div><div class="l">Verdict</div></div>
+      <div class="stat"><div class="v ok" id="stat-buy">0</div><div class="l">Lean Buy</div></div>
+      <div class="stat"><div class="v" id="stat-neutral">0</div><div class="l">Neutral</div></div>
+      <div class="stat"><div class="v info" id="stat-build">0</div><div class="l">Lean Build</div></div>
+    </div>
+
+    <div class="bar-meta">
+      <span id="bar-left">Mixed · score +0</span>
+      <span id="bar-right">0 buy · 0 neutral · 0 build</span>
+    </div>
+    <div class="bar" id="bar"></div>
+
+    <div class="callout">
+      <strong>Decision test</strong>
+      Buy when the tool is affordable, close enough, and likely to improve soon.
+      Build when the gap is critical, costs compound at scale, or the workflow needs deep control.
+    </div>
+
+    <div class="box">
+      <h2>Context</h2>
+      <div class="ctx-row"><b>As of:</b> <span id="as-of"></span></div>
+      <div class="ctx-row"><b>Problem:</b> <span id="problem"></span></div>
+      <div class="ctx-row"><b>Audience:</b> <span id="audience"></span></div>
+      <div class="ctx-row"><b>Workflow:</b> <span id="workflow"></span></div>
+    </div>
+
+    <div class="box">
+      <h2>Criteria</h2>
+      <ul class="criteria" id="criteria"></ul>
+    </div>
+
+    <p class="footer">Illustrative fill · not a financial audit · source: worked examples</p>
+  </div>
+  <script>
+    window.renderSnapshot = function (data) {
+      const verdict = data.verdict;
+      const score = data.score;
+      const buy = data.buyCount;
+      const neu = data.neutralCount;
+      const build = data.buildCount;
+      const scoreLabel = (score > 0 ? "+" : "") + String(score);
+
+      document.getElementById("verdict-pill").textContent = verdict;
+      document.getElementById("verdict-pill").className = "pill " + verdict;
+      document.getElementById("stat-verdict").textContent = verdict;
+      document.getElementById("stat-verdict").className = "v " + verdict;
+      document.getElementById("stat-buy").textContent = String(buy);
+      document.getElementById("stat-neutral").textContent = String(neu);
+      document.getElementById("stat-build").textContent = String(build);
+      document.getElementById("bar-left").textContent = verdict + " · score " + scoreLabel;
+      document.getElementById("bar-right").textContent =
+        buy + " buy · " + neu + " neutral · " + build + " build";
+
+      const bar = document.getElementById("bar");
+      bar.innerHTML = "";
+      const total = Math.max(buy + neu + build, 1);
+      [["buy", buy], ["neutral", neu], ["build", build]].forEach(([cls, n]) => {
+        if (n <= 0) return;
+        const span = document.createElement("span");
+        span.className = cls;
+        span.style.width = ((n / total) * 100) + "%";
+        bar.appendChild(span);
+      });
+
+      document.getElementById("as-of").textContent = data.asOf;
+      document.getElementById("problem").textContent = data.problem;
+      document.getElementById("audience").textContent = data.audience;
+      document.getElementById("workflow").textContent = data.workflowKind;
+      document.getElementById("subtitle").textContent =
+        data.scenarioTitle + " · illustrative Canvas-style snapshot";
+
+      const list = document.getElementById("criteria");
+      list.innerHTML = "";
+      (data.criteria || []).forEach((c) => {
+        const li = document.createElement("li");
+        const title = document.createElement("span");
+        title.textContent = c.title;
+        const lean = document.createElement("span");
+        lean.className = "lean " + c.lean;
+        lean.textContent =
+          c.lean === "buy" ? "Lean Buy" : c.lean === "build" ? "Lean Build" : "Neutral";
+        li.appendChild(title);
+        li.appendChild(lean);
+        list.appendChild(li);
+      });
+    };
+  </script>
+</body>
+</html>

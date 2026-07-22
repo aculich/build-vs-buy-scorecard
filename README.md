@@ -74,13 +74,15 @@ Sum across all eight criteria:
 
 Same job scored twice — **as of July 2021** and **as of July 2026** — to show how AI coding shifts the economics.
 
+![2021 → 2026 verdict matrix](examples/media/verdict-matrix.png)
+
 | Scenario | 2021 | 2026 |
 |----------|------|------|
 | Landing / lead-capture pages | Buy | Build |
 | SEO API-wrapper UIs | Buy | Build |
 | Legal / service-delivery ops | Buy | Buy |
 
-See [`examples/README.md`](examples/README.md) for filled scorecards, sources, and how to replay them in the Canvas.
+See [`examples/README.md`](examples/README.md) for filled scorecards, Canvas-style snapshot images, sources, and how to replay them in the Canvas.
 
 ## Canvas features
 

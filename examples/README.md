@@ -6,6 +6,10 @@ These are **illustrative leans** grounded in public posts — not audits of anyo
 
 ## Verdict matrix
 
+![2021 → 2026 verdict matrix](media/verdict-matrix.png)
+
+*Illustrative Canvas-style snapshots of the worked fills (not live IDE captures).*
+
 | Scenario | July 2021 | July 2026 | Pattern |
 |----------|-----------|-----------|---------|
 | [01 Landing / lead-capture pages](01-landing-pages/) | **Buy** | **Build** | Flip |
@@ -42,6 +46,18 @@ Or ask the agent: *Run the build-vs-buy scorecard for [scenario] as of July 2021
 ## Template
 
 Blank fill: [`_template.md`](_template.md).
+
+## Regenerate snapshots
+
+Canvas-style PNGs are produced from the filled scorecards (HTML twin + Playwright):
+
+```bash
+# from repo root (once): uv venv .venv-snapshots && uv pip install --python .venv-snapshots/bin/python playwright
+# .venv-snapshots/bin/python -m playwright install chromium
+.venv-snapshots/bin/python scripts/render_scorecard_snapshots.py
+```
+
+Outputs land under `examples/*/media/` and `examples/media/verdict-matrix.png`.
 
 ## Related research
 

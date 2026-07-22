@@ -1,0 +1,46 @@
+{
+  "scenarioTitle": "SEO API-wrapper UIs",
+  "asOf": "2026-07",
+  "problem": "Keyword, SERP, and backlink views formatted exactly for my workflow (API-backed, not a full Ahrefs clone)",
+  "audience": "Just me",
+  "workflowKind": "Core workflow",
+  "verdict": "Build",
+  "score": 4,
+  "buyCount": 0,
+  "neutralCount": 1,
+  "buildCount": 7,
+  "criteria": [
+    {
+      "title": "Start with the job",
+      "lean": "build"
+    },
+    {
+      "title": "Compare the real monthly cost",
+      "lean": "build"
+    },
+    {
+      "title": "Check the product gap",
+      "lean": "build"
+    },
+    {
+      "title": "Look at time to value",
+      "lean": "build"
+    },
+    {
+      "title": "Factor in scale",
+      "lean": "build"
+    },
+    {
+      "title": "Assess control vs. convenience",
+      "lean": "build"
+    },
+    {
+      "title": "Check roadmap risk",
+      "lean": "neutral"
+    },
+    {
+      "title": "Use a simple decision test",
+      "lean": "build"
+    }
+  ]
+}

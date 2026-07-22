@@ -1,0 +1,46 @@
+{
+  "scenarioTitle": "Landing / lead-capture pages",
+  "asOf": "2021-07",
+  "problem": "Ship and iterate lead-capture landing pages for email list growth",
+  "audience": "Just me",
+  "workflowKind": "Core workflow",
+  "verdict": "Buy",
+  "score": -6,
+  "buyCount": 7,
+  "neutralCount": 1,
+  "buildCount": 0,
+  "criteria": [
+    {
+      "title": "Start with the job",
+      "lean": "buy"
+    },
+    {
+      "title": "Compare the real monthly cost",
+      "lean": "buy"
+    },
+    {
+      "title": "Check the product gap",
+      "lean": "buy"
+    },
+    {
+      "title": "Look at time to value",
+      "lean": "buy"
+    },
+    {
+      "title": "Factor in scale",
+      "lean": "buy"
+    },
+    {
+      "title": "Assess control vs. convenience",
+      "lean": "buy"
+    },
+    {
+      "title": "Check roadmap risk",
+      "lean": "neutral"
+    },
+    {
+      "title": "Use a simple decision test",
+      "lean": "buy"
+    }
+  ]
+}
