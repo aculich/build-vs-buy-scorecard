@@ -15,6 +15,7 @@ Lean each of eight criteria (Buy / Neutral / Build), get a live verdict, then du
 | [`canvases/build-vs-buy-scorecard.canvas.tsx`](canvases/build-vs-buy-scorecard.canvas.tsx) | Interactive UI (Cursor Canvas) |
 | [`scorecards/build-vs-buy-scorecard.md`](scorecards/build-vs-buy-scorecard.md) | Human-editable checklist |
 | [`skills/build-vs-buy-scorecard/SKILL.md`](skills/build-vs-buy-scorecard/SKILL.md) | Agent skill to open and run the scorecard |
+| [`examples/`](examples/) | Worked 2021→2026 scorecard exemplars |
 
 ## Quick start
 
@@ -69,9 +70,21 @@ Sum across all eight criteria:
 
 **Decision test:** Buy when the tool is affordable, close enough, and likely to improve soon. Build when the gap is critical, costs compound at scale, or the workflow needs deep control.
 
+## Worked examples (2021 → 2026)
+
+Same job scored twice — **as of July 2021** and **as of July 2026** — to show how AI coding shifts the economics.
+
+| Scenario | 2021 | 2026 |
+|----------|------|------|
+| Landing / lead-capture pages | Buy | Build |
+| SEO API-wrapper UIs | Buy | Build |
+| Legal / service-delivery ops | Buy | Buy |
+
+See [`examples/README.md`](examples/README.md) for filled scorecards, sources, and how to replay them in the Canvas.
+
 ## Canvas features
 
-- Context: problem, audience (me / team), workaround vs core
+- Context: problem, **as of** (era), audience (me / team), workaround vs core
 - Eight collapsible criteria with lean select + notes
 - Live verdict, stats, and usage bar
 - **Send verdict to chat** — opens a new composer with the filled dump

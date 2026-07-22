@@ -198,6 +198,7 @@ export default function BuildVsBuyScorecard() {
   const dispatch = useCanvasAction();
 
   const [problem, setProblem] = useCanvasState("problem", "");
+  const [asOf, setAsOf] = useCanvasState("asOf", "");
   const [audience, setAudience] = useCanvasState<Audience>("audience", "me");
   const [workflowKind, setWorkflowKind] = useCanvasState<WorkflowKind>(
     "workflowKind",
@@ -232,6 +233,7 @@ export default function BuildVsBuyScorecard() {
       "Build vs. Buy scorecard dump — please summarize and advise.",
       "",
       `Problem: ${problem.trim() || "(not set)"}`,
+      `As of: ${asOf.trim() || "(not set)"}`,
       `Audience: ${audience === "me" ? "Just me" : "Team"}`,
       `Workflow: ${workflowKind === "workaround" ? "Quick workaround" : "Core workflow"}`,
       "",
@@ -304,6 +306,16 @@ export default function BuildVsBuyScorecard() {
                 value={problem}
                 onChange={setProblem}
                 placeholder="e.g. slide deck generation from meeting notes"
+              />
+            </Stack>
+            <Stack gap={4}>
+              <Text weight="medium" size="small">
+                As of (era)
+              </Text>
+              <TextInput
+                value={asOf}
+                onChange={setAsOf}
+                placeholder="e.g. 2021-07 or 2026-07"
               />
             </Stack>
             <Row gap={12} align="center">
